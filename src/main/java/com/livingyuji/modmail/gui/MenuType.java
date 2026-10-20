@@ -1,0 +1,18 @@
+package com.livingyuji.modmail.gui;
+
+public enum MenuType {
+    MAIN,
+    CREATE_TICKET,
+    TICKET_CATEGORY,
+    PLAYER_REPORT,
+    STAFF_REPORT_SUBMIT,
+    MY_TICKETS,
+    STAFF_TICKET_QUEUE,
+    PLAYER_REPORT_QUEUE,
+    OP_STAFF_REPORT_QUEUE,
+    TICKET_DETAILS,
+    REPORT_DETAILS,
+    ADMIN_CONFIG,
+    STATISTICS,
+    CONFIRM_ACTION
+}

@@ -1,0 +1,70 @@
+name: ModMail
+version: '1.0.0'
+main: com.livingyuji.modmail.ModMailPlugin
+api-version: '1.21'
+author: LivingYuji
+description: Production-oriented Minecraft server support ticket, player reporting, staff reporting, and moderation case management system.
+website: https://github.com/LivingYuji/ModMail
+
+commands:
+  modmail:
+    description: Primary ModMail ticket and report management command.
+    aliases: [mm]
+    permission: modmail.use
+    usage: /<command> [create|report|reportstaff|mytickets|tickets|reports|admin]
+
+permissions:
+  modmail.use:
+    description: Allows opening the ModMail support hub.
+    default: true
+  modmail.create:
+    description: Allows creating private support tickets.
+    default: true
+  modmail.report:
+    description: Allows submitting player misconduct reports.
+    default: true
+  modmail.reportstaff:
+    description: Allows submitting confidential staff complaints.
+    default: true
+  modmail.history.self:
+    description: Allows viewing personal ticket history.
+    default: true
+  modmail.reply:
+    description: Allows replying to active support tickets.
+    default: true
+  modmail.staff:
+    description: Grants basic staff access to ModMail.
+    default: op
+  modmail.tickets.view:
+    description: Allows viewing the server ticket queue.
+    default: op
+  modmail.claim:
+    description: Allows claiming tickets and reports.
+    default: op
+  modmail.assign:
+    description: Allows assigning tickets to other staff members.
+    default: op
+  modmail.notes:
+    description: Allows adding private internal staff notes.
+    default: op
+  modmail.reports.view:
+    description: Allows viewing player reports.
+    default: op
+  modmail.reports.manage:
+    description: Allows updating and resolving player reports.
+    default: op
+  modmail.history.others:
+    description: Allows viewing ticket and report history of other players.
+    default: op
+  modmail.admin:
+    description: Grants administrative access to ModMail settings.
+    default: op
+  modmail.reload:
+    description: Allows reloading ModMail configuration files.
+    default: op
+  modmail.export:
+    description: Allows exporting case transcripts.
+    default: op
+  modmail.backup:
+    description: Allows triggering database backups.
+    default: op

@@ -1,0 +1,36 @@
+# ==============================================================================
+# ModMail - Customizable Message Strings
+# Author & Original Project Credits: LivingYuji
+# Supports color codes with '&'
+# ==============================================================================
+
+messages:
+  prefix: "&8[&bModMail&8]&r "
+  no-permission: "&cYou do not have permission to execute this command."
+  player-only: "&cThis command can only be executed by in-game players."
+  ticket-created: "&aYour ticket &e%id% &ahas been submitted successfully! Staff will assist you shortly."
+  ticket-limit-reached: "&cYou already have %limit% open tickets. Please wait until your existing tickets are resolved."
+  ticket-cooldown: "&cPlease wait %seconds% seconds before creating another ticket."
+  ticket-not-found: "&cTicket &e%id% &cwas not found."
+  ticket-closed: "&eTicket &a%id% &ehas been closed by &f%actor%&e."
+  ticket-reopened: "&eTicket &a%id% &ehas been reopened by &f%actor%&e."
+  ticket-claimed: "&eTicket &a%id% &ehas been claimed by &b%staff%&e."
+  ticket-assigned: "&eTicket &a%id% &ehas been assigned to &b%staff%&e."
+  reply-sent: "&aReply added to ticket &e%id%&a."
+  note-added: "&bInternal staff note added to ticket &e%id%&b."
+  report-submitted: "&aPlayer report &e%id% &ahas been submitted for review. Thank you!"
+  report-cooldown: "&cPlease wait %seconds% seconds before submitting another report."
+  report-self-denied: "&cYou cannot report yourself!"
+  report-not-found: "&cReport &e%id% &cwas not found."
+  staff-report-submitted: "&aConfidential staff complaint &e%id% &ahas been securely submitted to Server Operators."
+  staff-report-denied: "&cUnknown command or insufficient permission."
+  input-prompt-ticket: "&ePlease type your ticket description in chat (or type &c/modmail cancel&e to cancel):"
+  input-prompt-report-desc: "&ePlease type the incident description in chat (or type &ccancel&e to cancel):"
+  input-prompt-report-evidence: "&ePlease type evidence link / URL (or type &cskip&e / &ccancel&e):"
+  input-prompt-reply: "&ePlease type your reply in chat (or type &ccancel&e to abort):"
+  input-cancelled: "&eInput session cancelled."
+  input-cancel-hint: "&7Type &c/modmail cancel &7or &ccancel &7to abort."
+  input-invalid-username: "&cInvalid username format. Please re-enter username (or type &ccancel&c):"
+  input-invalid-desc: "&cDescription must be between 5 and 2000 characters. Please re-enter (or type &ccancel&c):"
+  input-timed-out: "&cInput session timed out due to inactivity."
+  unread-notification: "&eYou have &a%count% &eunread reply/replies from server staff on your tickets! Use &b/modmail mytickets &eto view."
